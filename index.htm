@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diwali: the festival of lights</title>
+  <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600&family=Yatra+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#photos">Photos</a>
+    <a href="#share">Your Diwali</a>
+  </nav>
+
+  <header class="hero">
+    <h1>Happy Diwali</h1>
+    <p>The festival of lights, when steps, doorways and windows each get their own little flame.</p>
+    <a class="button" href="#share">Tell us about your Diwali</a>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>What is Diwali?</h2>
+      <p>Diwali is celebrated in India and around the world, usually in October or November. It stands for the victory of light over darkness and good over evil. Many people remember Lord Rama's return to Ayodhya and welcome Goddess Lakshmi into their homes. Jains and Sikhs also mark important events at this time.</p>
+      <h3>The five days</h3>
+      <ol class="days">
+        <li><strong>Dhanteras:</strong> buying gold, silver or new utensils</li>
+        <li><strong>Naraka Chaturdashi:</strong> also called Choti (small) Diwali</li>
+        <li><strong>Lakshmi Puja:</strong> the main night of diyas, prayers and sweets</li>
+        <li><strong>Govardhan Puja:</strong> remembering how Krishna lifted Govardhan hill</li>
+        <li><strong>Bhai Dooj:</strong> celebrating brothers and sisters</li>
+      </ol>
+    </section>
+
+    <section id="photos">
+      <h2>Diwali in pictures</h2>
+      <p>Click a photo to see it bigger.</p>
+      <div class="gallery">
+        <figure><button><img src="images/rangoli.jpg" alt="Colourful rangoli with four lit diyas"></button><figcaption>Rangoli to welcome guests</figcaption></figure>
+        <figure><button><img src="images/lighting.jpg" alt="Hands lighting a diya with a candle"></button><figcaption>Passing the flame</figcaption></figure>
+        <figure><button><img src="images/thali.jpg" alt="Red plate filled with lit diyas"></button><figcaption>A decorated puja thali</figcaption></figure>
+        <figure><button><img src="images/bokeh.jpg" alt="One diya in front of blurred lights"></button><figcaption>One small light</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="share">
+      <h2>How was your Diwali?</h2>
+      <form id="diwali-form">
+        <label>Your name <input name="name" maxlength="40" required></label>
+        <label>City (optional) <input name="city" maxlength="40"></label>
+        <fieldset id="diyas">
+          <legend>Light the diyas to rate it</legend>
+          <button type="button" aria-label="1 out of 5">🪔</button>
+          <button type="button" aria-label="2 out of 5">🪔</button>
+          <button type="button" aria-label="3 out of 5">🪔</button>
+          <button type="button" aria-label="4 out of 5">🪔</button>
+          <button type="button" aria-label="5 out of 5">🪔</button>
+        </fieldset>
+        <label>Favourite part
+          <select name="favourite" required>
+            <option value="">Choose one</option>
+            <option>Diyas</option>
+            <option>Rangoli</option>
+            <option>Sweets</option>
+            <option>Fireworks</option>
+            <option>Family time</option>
+          </select>
+        </label>
+        <label>Your story <textarea name="message" rows="4" maxlength="300" required></textarea></label>
+        <button class="button">Save my story</button>
+        <p id="note" role="status"></p>
+      </form>
+
+  <footer>Photos from Pexels by Eleod, Lara Jameson, Rudra Gupta, Study with Aanchal Singh and Yogendras31.</footer>
+
+  <dialog id="viewer"><img alt="Enlarged photo"></dialog>
+  <script src="script.js"></script>
+</body>
+</html>
